@@ -8,16 +8,16 @@ Codename: stable
 Architectures: aarch64 x86_64
 Components: main
 Description: Repositori resmi paket VieUnicorn untuk Termux
-Date: Mon, 07 Dec 2026 23:30:14 +0000
+Date: Mon, 07 Dec 2026 23:30:22 +0000
 SHA256:
- 82320fd21f558aa6087836cbadb77d0586481157d39b0431b600d8ff35b6e325 2863 main/binary-aarch64/Packages
- b794724c2cd0d3954c747f6015a7ac7aa3f8adfc9119997b6694a016482d56ab 756 main/binary-aarch64/Packages.gz
- 124632aea81b7276b2efeffa3f0c05beddaa5b0b709df4ad4415e629ba9a0ab1 2849 main/binary-x86_64/Packages
- 85fbe04c9b89b63d27db160e7815be427be6775c054b0245f5ce04156b5edc73 755 main/binary-x86_64/Packages.gz
+ 8dcb41c57904cb25cbed3331a35daa48193d32bb0e4fddfd9bba5eec0e41cb95 3272 main/binary-aarch64/Packages
+ e014ac3f3287cb3bca76cab85661c3701da04287ed97fabcfe191b614921365b 829 main/binary-aarch64/Packages.gz
+ 0b2e17c5c806a8490c9334b88b8e0189fb03565bf4974214063e2bdc81053cfa 3256 main/binary-x86_64/Packages
+ 6261331290b350db78de9139b45df49f57b014eba4038757ad94c2bc1b374061 825 main/binary-x86_64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSFEC0WxMKKfr1m6mF43GaLtSNyZQUCaxdBhgAKCRB43GaLtSNy
-ZYQ4AP9Wm55oWv3MLBTFW/EmdOzr6ggK6RDss/Y8kNlrRjfB3gD/eRMLLN9+dHWf
-xUd21Kk1O98/pplvu81HKR/4PpnuTAg=
-=asML
+iHUEARYKAB0WIQSFEC0WxMKKfr1m6mF43GaLtSNyZQUCaxdBjgAKCRB43GaLtSNy
+ZSL5AQDw3HvfDElf/JZ7Xbq33IeFqzqsXMHd+1mjrttB/myqvgEA6CwhmGlR0N/n
+BsA9m9t6Q6Q8TAC06cGgHbpjkT/L2QA=
+=UrDo
 -----END PGP SIGNATURE-----
