@@ -5,9 +5,9 @@ Codename: stable
 Architectures: aarch64 x86_64
 Components: main
 Description: Repositori resmi paket VieUnicorn untuk Termux
-Date: Mon, 07 Dec 2026 23:30:36 +0000
+Date: Mon, 07 Dec 2026 23:30:55 +0000
 SHA256:
- b604df80319286bf766d0410ca53134f1ffc9f6712021e0f8191ead53b834394 3681 main/binary-aarch64/Packages
- c01280a1696d33f6ba051b7a02d1b7ae3b2499e9d3ec7fc353997fbd69806acd 899 main/binary-aarch64/Packages.gz
- f3a6da3be585b69953d4d3b0369f6f96de487680761b61d95c82d7fe05016d7d 3663 main/binary-x86_64/Packages
- 78113c5c66ed5a6c135e4c0ab27c11873b567ca65a2f3782c925efdb970410df 900 main/binary-x86_64/Packages.gz
+ a966daa3a9c7849902ede4f65654e58a946bd76e2d6fbcfa8349da39b69759ee 4090 main/binary-aarch64/Packages
+ 2f4d928dcdebf5378910681c3119dc6ea9c81bbd253a6f5e5844b745b4cbe993 974 main/binary-aarch64/Packages.gz
+ 187e2de9396e451cb62fc6c350cbeabbdb05bdaa91cd03b79ff84958c27f0cb4 4070 main/binary-x86_64/Packages
+ 3d8738441e885d4940e71ff6f2a662d534474fe374f0a93cd2babb51c938a8e3 975 main/binary-x86_64/Packages.gz

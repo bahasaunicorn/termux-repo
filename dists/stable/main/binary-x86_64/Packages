@@ -115,3 +115,16 @@ Size: 2352432
 MD5sum: c03c53a076b4471e2e98ebfdb4925bb3
 SHA256: cf08c3883dc7f3187673594ca8f42b6d0e2f805d638fef754fc23442d4ed9080
 
+Package: unicorn26
+Version: 0.1.32
+Architecture: x86_64
+Maintainer: BahasaUnicorn
+Section: utils
+Priority: optional
+Description: Pemasang VieUnicorn 26 untuk Termux
+ CLI native Android untuk memasang paket VieUnicorn.
+Filename: pool/main/u/unicorn26/unicorn26_0.1.32_x86_64.deb
+Size: 2354232
+MD5sum: 534c3123cec7e0b2ac8c7527c0142029
+SHA256: a4b6942bcdfd5d9823604087349606e13aa0d00e3c5f07abdd9bec7aae3d5fb5
+
