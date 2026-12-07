@@ -1,0 +1,13 @@
+Package: unicorn26
+Version: 0.1.20
+Architecture: aarch64
+Maintainer: BahasaUnicorn
+Section: utils
+Priority: optional
+Description: Pemasang VieUnicorn 26 untuk Termux
+ CLI native Android untuk memasang paket VieUnicorn.
+Filename: pool/main/u/unicorn26/unicorn26_0.1.20_aarch64.deb
+Size: 2127542
+MD5sum: b230f5f2cc7fdbb9d114da8d629faf22
+SHA256: 899d50824254f3c06b656a916c218faeedcec709d2605b0fdab61974895d059a
+

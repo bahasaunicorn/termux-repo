@@ -1,0 +1,11 @@
+Origin: BahasaUnicorn
+Label: VieUnicorn Termux Repository
+Suite: stable
+Codename: stable
+Architectures: aarch64
+Components: main
+Description: Repositori resmi paket VieUnicorn untuk Termux
+Date: Mon, 07 Dec 2026 18:06:16 +0000
+SHA256:
+ c4064b04d56c142e2d1abc6d9606934a75d2285eeeba67e91758d6dc23e40e94 409 main/binary-aarch64/Packages
+ 516599e9136d5f409e66e654309cf69d06c5bfe0d78015c4f3c88f3ee945d795 314 main/binary-aarch64/Packages.gz
