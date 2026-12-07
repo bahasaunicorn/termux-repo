@@ -6,7 +6,12 @@ Section: utils
 Priority: optional
 Description: Pemasang VieUnicorn 26 untuk Termux
  CLI native Android untuk memasang paket VieUnicorn.
-Filename: pool/main/u/unicorn26/unicorn26_0.1.20_x86_64.deb\nSize: 2350828\nMD5sum: 331ef68bf8eaf17f02128dde2f0f3bf6\nSHA256: 97914db830af1649b6b68547511de441871c6e7a2ccf1b354600ead0a3b33edc\n\nPackage: unicorn26
+Filename: pool/main/u/unicorn26/unicorn26_0.1.20_x86_64.deb
+Size: 2350828
+MD5sum: 331ef68bf8eaf17f02128dde2f0f3bf6
+SHA256: 97914db830af1649b6b68547511de441871c6e7a2ccf1b354600ead0a3b33edc
+
+Package: unicorn26
 Version: 0.1.24
 Architecture: x86_64
 Maintainer: BahasaUnicorn
@@ -14,4 +19,21 @@ Section: utils
 Priority: optional
 Description: Pemasang VieUnicorn 26 untuk Termux
  CLI native Android untuk memasang paket VieUnicorn.
-Filename: pool/main/u/unicorn26/unicorn26_0.1.24_x86_64.deb\nSize: 2352658\nMD5sum: 32d6ed5b05f0161ac325540919197d9f\nSHA256: 8a6ffd153ead3300d6c63e190c7e8ea2cc12d09eec57254022e74e7d42c84973\n\n
+Filename: pool/main/u/unicorn26/unicorn26_0.1.24_x86_64.deb
+Size: 2352658
+MD5sum: 32d6ed5b05f0161ac325540919197d9f
+SHA256: 8a6ffd153ead3300d6c63e190c7e8ea2cc12d09eec57254022e74e7d42c84973
+
+Package: unicorn26
+Version: 0.1.25
+Architecture: x86_64
+Maintainer: BahasaUnicorn
+Section: utils
+Priority: optional
+Description: Pemasang VieUnicorn 26 untuk Termux
+ CLI native Android untuk memasang paket VieUnicorn.
+Filename: pool/main/u/unicorn26/unicorn26_0.1.25_x86_64.deb
+Size: 2350972
+MD5sum: d81be68329c71a3e8cecf2eb2fc01fd2
+SHA256: d3fea9452fc40a5865e7840fa0da656c2b0f61e527575ad8c0bb0560078824d4
+
